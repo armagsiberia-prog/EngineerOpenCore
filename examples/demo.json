@@ -1,0 +1,34 @@
+[
+  {
+    "brand": "DemoWorks",
+    "model": "DW-100",
+    "doc_type": "manual",
+    "source": "Fictional demo manual",
+    "page": 1,
+    "text": "DW-100 pump inspection procedure. Pump identifier AB-123. This is synthetic evidence, not service advice."
+  },
+  {
+    "brand": "DemoWorks",
+    "model": "DW-1000",
+    "doc_type": "manual",
+    "source": "Fictional demo manual",
+    "page": 2,
+    "text": "DW-1000 pump inspection procedure. Pump identifier AB-1234."
+  },
+  {
+    "brand": "DemoWorks",
+    "model": "DW-100",
+    "doc_type": "parts",
+    "source": "Fictional demo parts list",
+    "page": 3,
+    "text": "DW-100 pump AB-123."
+  },
+  {
+    "brand": "LG",
+    "model": "DW-100",
+    "doc_type": "manual",
+    "source": "Fictional test fixture",
+    "page": 4,
+    "text": "DW-100 valve XX-900."
+  }
+]
