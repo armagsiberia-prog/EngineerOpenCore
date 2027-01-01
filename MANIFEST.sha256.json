@@ -1,0 +1,58 @@
+{
+  ".gitignore": {
+    "bytes": 193,
+    "sha256": "588cb921debcc9072b7190a81834e0b664f260eb93b745ab72e6625392af1252"
+  },
+  "CONTRIBUTING.md": {
+    "bytes": 636,
+    "sha256": "192c77d81389e2e4c939043fad2c99db8d37dbff3cc28017a5900da66e9ad17b"
+  },
+  "core.py": {
+    "bytes": 6796,
+    "sha256": "bfc51a33a4299fe7f2966ecba5f553721328d2b121ce89c1a73970bac16a565d"
+  },
+  "examples/demo.json": {
+    "bytes": 848,
+    "sha256": "00e08049b24a43a4008de0b5d891c96d3f9c3a0c4494041d7aa207af0e19d8af"
+  },
+  "LICENSE": {
+    "bytes": 1107,
+    "sha256": "7429f84265ec6480e60775170da25156bd6ef74e6310a427a371c63a45f748c4"
+  },
+  "NOTICE.md": {
+    "bytes": 1847,
+    "sha256": "bb1d784f9f0cf05441018c3239db53d02431121aeeb728027b2fbd965bdff1ec"
+  },
+  "rag.py": {
+    "bytes": 6858,
+    "sha256": "1249fa886aa5b60ab1c686bbce45b54c53269633b7af15ba859e5428dae41664"
+  },
+  "README.md": {
+    "bytes": 3679,
+    "sha256": "c21a55c5dec111d4602155673106e41498145e89798bede01a965d62b34e9235"
+  },
+  "requirements-windows-py312.lock": {
+    "bytes": 597,
+    "sha256": "a508fc7850d39a3638ad3c0a2d8a24783137259d022d9671f1b96da430b84b2c"
+  },
+  "requirements.txt": {
+    "bytes": 27,
+    "sha256": "97ee7233b07fa8fe86cf88447696b847f49d2d8c20f0ef9e27c00aa08dda405e"
+  },
+  "SECURITY.md": {
+    "bytes": 921,
+    "sha256": "14ef43a2c8eb916f95308a305d1571b9b86b06adac7c71f0881b9444e137e327"
+  },
+  "server.py": {
+    "bytes": 902,
+    "sha256": "9e817550e5ac612548b200159c050dbcfc7b9af005bfde244c704c5ade8f843a"
+  },
+  "test_core.py": {
+    "bytes": 5813,
+    "sha256": "efce4dc96400e24e513cad07b18903b558f81bae9034576e110558808a80a34e"
+  },
+  "VERSION": {
+    "bytes": 10,
+    "sha256": "f2fd939b0a04663d8c5d5219f48575816ff5025e194e7a351c59d3c40eeac034"
+  }
+}
